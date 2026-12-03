@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.3.0
+
+- The WhatsApp send operation's media takes `file_id`, the ID of a file uploaded to Bird from the same sending number, in place of `url`.
+
 ## 0.2.1
 
 - The Update a voice number description no longer says that binding a sequence with recording needs preview access, and the Create a voice call description says how to look up the call's sequence run.

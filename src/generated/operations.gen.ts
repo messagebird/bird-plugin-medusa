@@ -215,7 +215,8 @@ type InputTag = {
 type InputTemplateSlug = string;
 
 type InputWhatsAppAudioSend = {
-  url: string;
+  file_id?: InputWhatsAppFileID;
+  url?: string;
   voice?: boolean;
 };
 
@@ -271,13 +272,17 @@ type InputWhatsAppContactUrlSend = {
 
 type InputWhatsAppDocumentSend = {
   caption?: string;
+  file_id?: InputWhatsAppFileID;
   filename?: string;
-  url: string;
+  url?: string;
 };
+
+type InputWhatsAppFileID = string;
 
 type InputWhatsAppImageSend = {
   caption?: string;
-  url: string;
+  file_id?: InputWhatsAppFileID;
+  url?: string;
 };
 
 type InputWhatsAppInteractiveButtonSend = (
@@ -508,6 +513,7 @@ type InputWhatsAppMessageTemplateComponent = {
 };
 
 type InputWhatsAppMessageTemplateComponentParameter = {
+  file_id?: InputWhatsAppFileID;
   filename?: string;
   location?: InputWhatsAppLocationSend;
   name?: string;
@@ -517,7 +523,8 @@ type InputWhatsAppMessageTemplateComponentParameter = {
 };
 
 type InputWhatsAppStickerSend = {
-  url: string;
+  file_id?: InputWhatsAppFileID;
+  url?: string;
 };
 
 type InputWhatsAppTemplateID = string;
@@ -552,7 +559,8 @@ type InputWhatsAppTextSend = {
 
 type InputWhatsAppVideoSend = {
   caption?: string;
-  url: string;
+  file_id?: InputWhatsAppFileID;
+  url?: string;
 };
 
 type OutputBrandID = string;
@@ -1070,6 +1078,7 @@ type OutputWhatsAppMessageTemplateComponent = {
 };
 
 type OutputWhatsAppMessageTemplateComponentParameter = {
+  file_id?: OutputWhatsAppFileID;
   filename?: string;
   location?: OutputWhatsAppLocationSend;
   name?: string;
