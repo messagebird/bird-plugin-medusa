@@ -6,7 +6,7 @@ The suite covers email, SMS, WhatsApp, template data, attachments, provider and 
 
 ## Run from a fresh checkout
 
-Use a Node version supported by this package. In the Bird monorepo, use the pnpm version pinned in the root `package.json` and run `pnpm install --frozen-lockfile` from the repository root, then:
+Use a Node version supported by this package. In the Bird monorepo, use the Node version pinned in the root `.tool-versions` and the pnpm version pinned in the root `package.json`, and run `pnpm install --frozen-lockfile` from the repository root, then:
 
 ```sh
 beak check integrations/medusa:integration

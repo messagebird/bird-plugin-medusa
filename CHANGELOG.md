@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.3.1
+
+- Refresh bundled Bird API schemas.
+
 ## 0.3.0
 
 - The WhatsApp send operation's media takes `file_id`, the ID of a file uploaded to Bird from the same sending number, in place of `url`.

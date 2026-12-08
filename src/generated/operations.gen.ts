@@ -1025,6 +1025,7 @@ type OutputWhatsAppMessage = {
   read_count?: number;
   recipient_count?: number;
   reference?: OutputMessageReference;
+  referral?: OutputWhatsAppReferral;
   sent_at?: (string | null);
   status: OutputWhatsAppMessageStatus;
   sticker?: OutputWhatsAppSticker;
@@ -1091,6 +1092,28 @@ type OutputWhatsAppReaction = {
   emoji: string;
   from: OutputWhatsAppAddress;
 };
+
+type OutputWhatsAppReferral = OutputWhatsAppReferralFields;
+
+type OutputWhatsAppReferralFields = {
+  body?: string;
+  ctwa_clid?: string;
+  headline?: string;
+  media?: OutputWhatsAppReferralMedia;
+  ref?: string;
+  source_id?: string;
+  source_type?: OutputWhatsAppReferralSourceType;
+  source_url?: string;
+  welcome_message?: string;
+};
+
+type OutputWhatsAppReferralMedia = {
+  thumbnail_url?: string;
+  type?: string;
+  url?: string;
+};
+
+type OutputWhatsAppReferralSourceType = string;
 
 type OutputWhatsAppSticker = (
   {
