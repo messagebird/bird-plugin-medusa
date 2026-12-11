@@ -13,7 +13,7 @@ npm install @messagebird/bird-plugin-medusa
 Set your Bird credentials in your hosting platform's environment settings. For local development, add them to `.env` and keep that file out of version control:
 
 ```dotenv
-BIRD_API_KEY=your_bird_access_key
+BIRD_API_KEY=YOUR_API_KEY
 BIRD_EMAIL_FROM=notifications@example.com
 BIRD_SMS_FROM=YourShop
 ```
@@ -98,7 +98,7 @@ Send SMS through the same Notification Module:
 
 ```ts
 await notificationModuleService.createNotifications({
-  to: "+31612345678",
+  to: "+12025550143",
   channel: "sms",
   template: "order-shipped",
   data: { order_id: "123", tracking_url: "https://shop.example/track/123" },
@@ -107,7 +107,7 @@ await notificationModuleService.createNotifications({
 
 Create and publish `order-shipped` as an SMS template first. Its category comes from the template; do not pass `provider_data.category` for SMS template sends.
 
-WhatsApp uses `channel: "whatsapp"` and accepts approved template IDs (`wat_…`) or slugs. Pass template components in `data.components`. See [WhatsApp templates and text](whatsapp.md) for examples and sender requirements.
+WhatsApp uses `channel: "whatsapp"` and accepts approved template IDs (`wat_…`) or slugs. Pass template components in `data.components`. See [WhatsApp templates and text](https://github.com/messagebird/bird-plugin-medusa/blob/main/whatsapp.md) for examples and sender requirements.
 
 ## Inline content and provider options
 
@@ -131,6 +131,6 @@ The provider makes one request with a 30-second timeout. It does not retry an un
 
 ## Develop
 
-Run `pnpm lint`, `pnpm test`, and `pnpm build` in this package. Lint uses Medusa's module-provider ESLint preset and checks TypeScript types. Tests mock Bird's HTTP responses and send no messages. Run `pnpm test:integration` for the real Medusa Notification Module and PostgreSQL checks; see [integration test prerequisites and database cleanup](integration-tests/README.md). `npm pack` creates an installable package for testing in a Medusa application before publication; integration tests are included in source mirrors and excluded from npm packages.
+Run `pnpm lint`, `pnpm test`, and `pnpm build` in this package. Lint uses Medusa's module-provider ESLint preset and checks TypeScript types. Tests mock Bird's HTTP responses and send no messages. Run `pnpm test:integration` for the real Medusa Notification Module and PostgreSQL checks; see [integration test prerequisites and database cleanup](https://github.com/messagebird/bird-plugin-medusa/blob/main/integration-tests/README.md). `npm pack` creates an installable package for testing in a Medusa application before publication; integration tests are included in the [source repository](https://github.com/messagebird/bird-plugin-medusa) and excluded from npm packages.
 
-Source changes live in the Bird monorepo. The [release repository](https://github.com/messagebird/bird-plugin-medusa) is a mirror; versions and releases follow Bird's surface release process. Publishing and Medusa catalog visibility are separate steps. This package includes Medusa's documented notification integration discovery keywords.
+This repository is a read-only release mirror. Open issues or pull requests here; accepted changes are applied upstream and ship in the next release.

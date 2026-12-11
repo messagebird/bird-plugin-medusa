@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.3.2
+
+- Recognize the Competitive Insights spend-cap error (E24007) by its code when classifying API errors.
+- The Competitive Insights brand-limit error (E10017) now explains which watched brands count toward the limit and when a removed or paused brand frees its slot.
+
 ## 0.3.1
 
 - Refresh bundled Bird API schemas.
