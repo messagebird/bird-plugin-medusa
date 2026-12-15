@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.4.0
+
+- Expose eSIM balance check time and confirmed unavailability separately from the last measurement.
+- Documents the contacts quota refusal E10034.
+
 ## 0.3.2
 
 - Recognize the Competitive Insights spend-cap error (E24007) by its code when classifying API errors.
