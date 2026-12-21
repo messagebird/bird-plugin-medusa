@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.4.1
+
+- Clarify that an activated eSIM can have an unknown service end when its supplier lifetime is unspecified.
+
 ## 0.4.0
 
 - Expose eSIM balance check time and confirmed unavailability separately from the last measurement.
